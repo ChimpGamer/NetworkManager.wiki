@@ -4,6 +4,9 @@ Requirements:
 1. BungeeCord Server that is configured.
 2. MySQL Server with a database and a user account. (If your MySQL Server is on a other server then your Web Server you need to allow remote connections.) (MariaDB 10 Recommended (MariaDB is a fork of MySQL)).
 
+
+***Installation
+
 Installation:
 1. Drop the plugin (NetworkManager) in your BungeeCord plugins folder.
 2. Start your BungeeCord server.
