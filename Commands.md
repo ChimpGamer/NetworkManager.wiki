@@ -21,6 +21,6 @@
 
 # NetworkManager Bridge
 
-* /nmb
+* /nmb (reload)
 * /reportsgui
 * /lookupgui (username)
