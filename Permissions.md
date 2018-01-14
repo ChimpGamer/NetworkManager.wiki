@@ -1,0 +1,21 @@
+## Punishments
+`networkmanager.punishment.ban`<br>
+`networkmanager.punishment.tempban`<br>
+`networkmanager.punishment.ipban`<br>
+`networkmanager.punishment.mute`<br>
+`networkmanager.punishment.tempmute`<br>
+`networkmanager.punishment.ipmute`<br>
+`networkmanager.punishment.kick`<br>
+`networkmanager.punishment.warn`<br>
+`networkmanager.punishment.report`<br>
+`networkmanager.punishment.note`<br>
+`networkmanager.punishment.ban.alert`<br>
+`networkmanager.punishment.tempban.alert`<br>
+`networkmanager.punishment.ipban.alert`<br>
+`networkmanager.punishment.mute.alert`<br>
+`networkmanager.punishment.tempmute.alert`<br>
+`networkmanager.punishment.ipmute.alert`<br>
+`networkmanager.punishment.kick.alert`<br>
+`networkmanager.punishment.warn.alert`<br>
+`networkmanager.punishment.report.alert`<br>
+`networkmanager.punishment.note.alert`<br>
