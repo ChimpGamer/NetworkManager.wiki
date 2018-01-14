@@ -1,6 +1,7 @@
 
 ### Basic example of using the NetworkManager api
 
+```
 public class ExampleAPI {
     private NetworkManager networkManager;
     private NetworkManagerAPI networkManagerAPI;
@@ -33,6 +34,7 @@ public class ExampleAPI {
         return networkManagerAPI;
     }
 }
+```
 
 ## Events
 * CommandBlockerEven
