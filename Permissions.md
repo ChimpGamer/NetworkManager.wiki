@@ -1,3 +1,8 @@
+Here you will find the Permission of NetworkManager and NetworkManagerBridge.
+If there is a permission missing or you can't find one. Please contact us!
+
+Permission for almost everything is: `networkmanager.*`
+
 ## Punishments
 `networkmanager.punishment.ban`<br>
 `networkmanager.punishment.tempban`<br>
@@ -77,3 +82,12 @@
 `networkmanager.staffchat`<br>
 `networkmanager.staff`<br>
 `networkmanager.tickets`<br>
+`networkmanager.chatlock.bypass`<br>
+`networkmanager.anticaps.bypass`<br>
+`networkmanager.commandblocker.bypass`<br>
+`networkmanager.maintenance.bypass`<br>
+`networkmanager.notification.join`<br>
+`networkmanager.fullproxy.bypass`<br>
+`networkmanager.tabcompletechat`<br>
+`networkmanager.reports.gui`<br>
+`networkmanager.lookup.gui`<br>
