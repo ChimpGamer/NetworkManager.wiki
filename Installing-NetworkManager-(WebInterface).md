@@ -1,13 +1,13 @@
-Requirements:
+## Requirements
 1. Web Server that supports Php5+ (Php7.x recommended) 
 2. MySQL Server with a database and a user account. (If your MySQL Server is on a other server then your Web Server you need to allow remote connections.) (MariaDB 10 Recommended (MariaDB is a fork of MySQL)).
 
-Installation:
+## Installation
 1. You'll need to download the latest version of NetworkManager (WebInterface). Once downloaded unzip the file and upload the content of the ZIP into your web directory. (example: /var/www/html/networkmanager).
 2. Now configure the WebInterface. Navigate to something like: 'http://YOUR_IP_OR_DOMAIN/your_path/install.php'.
 3. Follow the instructions on the screen. You need your MySQL details and ensure you have set 'inc/php/dep/config.php' to permissions 777 before clicking Install Now! (Its recommended to set this back to 644 once you are done).
 4. Now you create the Admin account. Then you will be redirected to the login.
 
-Common issues:
+## Common issues
 1. Cannot Write File: Repeat step 3.
 2. Cannot connect to database: Make sure the MySQL details you filled in are correct.
