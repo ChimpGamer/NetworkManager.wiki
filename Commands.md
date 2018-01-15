@@ -44,7 +44,7 @@
 
 * /nmperms reload (global)
 
-## Chats
+## Chat
 * /staffchat <message>
 * /staffchat toggle
 * /adminchat <message>
@@ -58,6 +58,18 @@
 * /helpop <message>
 * /announce <global/servername> <message>
 * /socialspy
+
+## Others
+* /ping (username)
+* /playtime (username/top)
+* /find <username>
+* /gtps
+* /lookup <username>
+* /maintenance <toggle/enable/disable/status>
+* /nick (off/reset/playername) (nickname/off/reset)
+* /seen <username>
+* /staff list
+* /ticket <list/register/create/respond> (password/title/ticket-id) (message)
 
 # NetworkManager Bridge
 
