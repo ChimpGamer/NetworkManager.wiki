@@ -29,7 +29,7 @@
 * /nmperms user [username] prefix/suffix remove
 * /nmperms user [username] haspermission [permission]
 * /nmperms user [username]
-`<br>`
+
 * /nmperms groups
 * /nmperms group [group] create (weight)
 * /nmperms group [group] delete
@@ -41,7 +41,7 @@
 * /nmperms group [group] haspermission [permission]
 * /nmperms group [group] members
 * /nmperms group [group]
-`<br>`
+
 * /nmperms reload (global)
 
 # NetworkManager Bridge
