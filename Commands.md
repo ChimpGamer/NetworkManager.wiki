@@ -44,6 +44,21 @@
 
 * /nmperms reload (global)
 
+## Chats
+* /staffchat <message>
+* /staffchat toggle
+* /adminchat <message>
+* /adminchat toggle
+* /chatlock
+* /clearchat <global/servername>
+* /chatlog <username>
+* /msg <username> <message>
+* /msg toggle
+* /reply <message>
+* /helpop <message>
+* /announce <global/servername> <message>
+* /socialspy
+
 # NetworkManager Bridge
 
 * /nmb (reload)
