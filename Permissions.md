@@ -81,6 +81,8 @@ Permission for almost everything is: `networkmanager.*`
 `networkmanager.socialspy`<br>
 `networkmanager.staffchat`<br>
 `networkmanager.staff`<br>
+`networkmanager.slashserver.<servername>`<br>
+`networkmanager.slashserver.*`<br>
 `networkmanager.tickets`<br>
 `networkmanager.chatlock.bypass`<br>
 `networkmanager.anticaps.bypass`<br>
