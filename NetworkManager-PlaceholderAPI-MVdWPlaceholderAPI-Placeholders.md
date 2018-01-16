@@ -4,6 +4,8 @@
 
 ## Placeholders
 NOTE: PlaceholderAPI placeholders start and end with % like %networkmanager_players%. MVdWPlaceholderAPI placeholders start and end with {} like {networkmanager_players}.
+<br>
+
 networkmanager_players<br>
 networkmanager_nickname<br>
 networkmanager_country<br>
