@@ -13,17 +13,25 @@ public class ExampleAPI {
             networkManagerAPI = networkManager.getNetworkManagerAPI();
         }
     }
-    
+
     public Player getPlayer(UUID uuid) {
         return getNetworkManagerAPI().getPlayer(uuid);
     }
-    
+
     public Player getPlayer(String username) {
         return getNetworkManagerAPI().getPlayer(username);
     }
     
+    public PermissionPlayer getPermissionsPlayer(UUID uuid) {
+        return getNetworkManager().getPermissionManager().getPermissionPlayer(uuid);
+    }
+
     public String getPlayerNickname(String username) {
         return getNetworkManagerAPI().getPlayer(username).getNickname();
+    }
+    
+    public ArrayList<Group> getPlayerGroups(UUID uuid) {
+        return getPermissionsPlayer(uuid).getGroups();
     }
 
     private NetworkManager getNetworkManager() {
