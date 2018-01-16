@@ -1,5 +1,5 @@
 ## Requirements
-1. The NetworkManagerBridge plugin installed and configured on your spigot server.
+1. The [NetworkManagerBridge](https://www.spigotmc.org/resources/networkmanagerbridge.44334/) plugin installed and configured on your spigot server.
 2. [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) or [MVdWPlaceholderAPI](https://www.spigotmc.org/resources/mvdwplaceholderapi.11182/) Installed.
 
 ## Placeholders
