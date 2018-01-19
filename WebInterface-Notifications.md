@@ -6,6 +6,6 @@
 
 ## Configuration
 
-[Enable Notifications](https://support.google.com/chrome/answer/3220216?co=GENIE.Platform%3DDesktop&hl=en) in Google Chrome<br>
+[Enable Notifications](https://support.google.com/chrome/answer/3220216?co=GENIE.Platform%3DDesktop&hl=en) in Google Chrome (Might require HTTPS)<br>
 [Enable Notifications](https://support.mozilla.org/en-US/kb/push-notifications-firefox) in Firefox<br>
 [Enable Notifications](https://blogs.windows.com/msedgedev/2016/05/16/web-notifications-microsoft-edge/) in Microsoft Edge<br>
