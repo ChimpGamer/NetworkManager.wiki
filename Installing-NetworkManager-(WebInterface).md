@@ -11,5 +11,5 @@
 5. Delete the install.php and install_data.php. Thats all!
 
 ## Common issues
-1. Cannot Write File: Repeat step 3.
+1. Cannot Write File: It means it can't write to the config.php file. You need to give it the correct permissions. Repeat step 3.
 2. Cannot connect to database: Make sure the MySQL details you filled in are correct.
