@@ -1,9 +1,9 @@
-# Requirements
+## Requirements
 1. Make sure you have Java 8 installed!​
 2. Make sure NetworkManager (BungeeCord) is successfully configured and working.
 3. Make sure you have set in your spigot.yml bungeecord: true
 
-# Installation
+## Installation
 
 1. Drop the plugin (NetworkManager) in your BungeeCord plugins folder.
 2. Start your Spigot server.
