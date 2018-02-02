@@ -93,3 +93,10 @@ Permission for almost everything is: `networkmanager.*`
 `networkmanager.tabcompletechat`<br>
 `networkmanager.reports.gui`<br>
 `networkmanager.lookup.gui`<br>
+`networkmanager.punishment.gui`<br>
+`networkmanager.tags.gui`<br>
+`networkmanager.tag.create`<br>
+`networkmanager.tag.delete`<br>
+`networkmanager.tag.setdescription`<br>
+`networkmanager.tags.set`<br>
+`networkmanager.tags.unset`<br>
