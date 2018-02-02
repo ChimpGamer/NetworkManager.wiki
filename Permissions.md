@@ -98,5 +98,5 @@ Permission for almost everything is: `networkmanager.*`
 `networkmanager.tag.create`<br>
 `networkmanager.tag.delete`<br>
 `networkmanager.tag.setdescription`<br>
-`networkmanager.tags.set`<br>
-`networkmanager.tags.unset`<br>
+`networkmanager.tag.set`<br>
+`networkmanager.tag.unset`<br>
