@@ -35,6 +35,11 @@
 `/nmperms haspermission <permission>`<br>
 `/nmperms reload  |  /nmperms globalreload`<br>
 
+All server and world parameters can be replaced by "all" to indicate a global setting.<br>
+When removing permissions or player groups, all server, world and expiry date parameters can be replaced by "any" to remove any occurrences of that parameter.<br>
+Parameters within ()'s are optional parameters.<br>
+Parameters within <>'s are required.<br>
+
 ## How to
 
 - How do I add a default group: You can use the command `/nmperms user [default] addgroup <group>`
