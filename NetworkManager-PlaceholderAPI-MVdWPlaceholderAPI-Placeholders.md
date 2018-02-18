@@ -31,12 +31,7 @@ networkmanager_ownsuffix<br>
 networkmanager_primarygroup<br>
 
 ### PlaceholderAPI ONLY!
-%networkmanager_has_permission_[permission]%<br>
-%networkmanager_has_user_permission_[permission]%<br>
-%networkmanager_has_group_permission_[permission]%<br>
 %networkmanager_playtime_top_<1,2,3,4,etc>%<br>
 %networkmanager_group_<groupname>_id%<br>
-%networkmanager_group_<groupname>_weight%<br>
-%networkmanager_group_<groupname>_prefix%<br>
-%networkmanager_group_<groupname>_suffix%<br>
-%networkmanager_group_<groupname>_isdefault%<br>
+%networkmanager_group_<groupname>_ladder%<br>
+%networkmanager_group_<groupname>_rank%<br>
