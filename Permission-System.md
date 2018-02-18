@@ -37,5 +37,5 @@
 
 ## How to
 
-- How do I add a default group: You can use the command /nmperms user [default] addgroup <group>
-- How do I remove a default group: You can use the command /nmperms user [default] removegroup <g> roup>> 
+- How do I add a default group: You can use the command `/nmperms user [default] addgroup <group>`
+- How do I remove a default group: You can use the command `/nmperms user [default] removegroup <group>`
