@@ -2,35 +2,35 @@
 
 ## Commands
 
-/nmperms user <user>'<br>'
-/nmperms user <user> promote <ladder>'<br>'
-/nmperms user <user> demote <ladder>'<br>'
-/nmperms user <user> setrank <group>'<br>'
-/nmperms user <user> addgroup <group> (server) (expires)'<br>'
-/nmperms user <user> removegroup <group> (server) (expires)'<br>'
-/nmperms user <user> add <permission> (server) (world) (expires)'<br>'
-/nmperms user <user> remove <permission> (server) (world) (expires)'<br>'
-/nmperms user <user> clearperms'<br>'
-/nmperms user <user> delete'<br>'
-/nmperms user <user> create'<br>'
-/nmperms user <user> prefix set/remove <prefix>'<br>'
-/nmperms user <user> suffix set/remove <suffix>'<br>'
-/nmperms user <user> haspermission <permission> (server) (world)'<br>'
-/nmperms groups'<br>'
-/nmperms group <group>'<br>'
-/nmperms group <group> create (ladder) (rank)'<br>'
-/nmperms group <group> delete'<br>'
-/nmperms group <group> clearperms'<br>'
-/nmperms group <group> add <permission> (server) (world) (expires)'<br>'
-/nmperms group <group> remove <permission> (server) (world) (expires)'<br>'
-/nmperms group <group> parents add/remove <parent>'<br>'
-/nmperms group <group> prefix set <prefix> (server) | ... prefix remove (server)'<br>'
-/nmperms group <group> suffix set <suffix> (server) | ... suffix remove (server)'<br>'
-/nmperms group <group> setladder <ladder>'<br>'
-/nmperms group <group> setrank <rank>'<br>'
-/nmperms group <group> rename <name>'<br>'
-/nmperms group <group> haspermission <permission> (server) (world)'<br>'
-/nmperms group <group> members'<br>'
-/nmperms ladders'<br>'
-/nmperms haspermission <permission>'<br>'
-/nmperms reload  |  /nmperms globalreload'<br>'
+/nmperms user <user><br>
+/nmperms user <user> promote <ladder><br>
+/nmperms user <user> demote <ladder><br>
+/nmperms user <user> setrank <group><br>
+/nmperms user <user> addgroup <group> (server) (expires)<br>
+/nmperms user <user> removegroup <group> (server) (expires)<br>
+/nmperms user <user> add <permission> (server) (world) (expires)<br>
+/nmperms user <user> remove <permission> (server) (world) (expires)<br>
+/nmperms user <user> clearperms<br>
+/nmperms user <user> delete<br>
+/nmperms user <user> create<br>
+/nmperms user <user> prefix set/remove <prefix><br>
+/nmperms user <user> suffix set/remove <suffix><br>
+/nmperms user <user> haspermission <permission> (server) (world)<br>
+/nmperms groups<br>
+/nmperms group <group><br>
+/nmperms group <group> create (ladder) (rank)<br>
+/nmperms group <group> delete<br>
+/nmperms group <group> clearperms<br>
+/nmperms group <group> add <permission> (server) (world) (expires)<br>
+/nmperms group <group> remove <permission> (server) (world) (expires)<br>
+/nmperms group <group> parents add/remove <parent><br>
+/nmperms group <group> prefix set <prefix> (server) | ... prefix remove (server)<br>
+/nmperms group <group> suffix set <suffix> (server) | ... suffix remove (server)<br>
+/nmperms group <group> setladder <ladder><br>
+/nmperms group <group> setrank <rank><br>
+/nmperms group <group> rename <name><br>
+/nmperms group <group> haspermission <permission> (server) (world)<br>
+/nmperms group <group> members<br>
+/nmperms ladders<br>
+/nmperms haspermission <permission><br>
+/nmperms reload  |  /nmperms globalreload<br>
