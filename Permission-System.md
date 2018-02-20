@@ -45,4 +45,4 @@ Parameters within <>'s are required.<br>
 - How do I add a default group: You can use the command `/nmperms user [default] addgroup <group>`
 - How do I remove a default group: You can use the command `/nmperms user [default] removegroup <group>`
 - How can I create a prefix/suffix with spaces: You can put the prefix/suffix between quotes like "&7[ &c&lNetwork Manager &7]"
-- How can I use nmperms in my spigot console: Simple you use `/nmpb`. nmpb stands for NetworkManagerBridgePerms
+- How can I use nmperms in my spigot console: Simple you use `/nmpb`. nmpb stands for NetworkManagerBridgePerms (This requires you to install and configure the NetworkManagerBridge)
