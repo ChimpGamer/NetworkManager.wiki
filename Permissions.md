@@ -100,3 +100,5 @@ Permission for almost everything is: `networkmanager.*`
 `networkmanager.tag.setdescription`<br>
 `networkmanager.tag.set`<br>
 `networkmanager.tag.unset`<br>
+`networkmanager.tag.<tag>`<br>
+`networkmanager.tag.*`<br>
