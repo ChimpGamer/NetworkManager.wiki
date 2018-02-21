@@ -29,6 +29,7 @@ networkmanager_suffix<br>
 networkmanager_ownprefix<br>
 networkmanager_ownsuffix<br>
 networkmanager_primarygroup<br>
+networkmanager_tag<br>
 
 ### PlaceholderAPI ONLY!
 %networkmanager_playtime_top_<1,2,3,4,etc>%<br>
