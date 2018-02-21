@@ -8,7 +8,7 @@
 ## Installation
 1. Enable the tags module (module_tags).
 2. Create some tags in the Web Interface or with the command.
-3. Assign the permissions (networkmanager.tag.<Tagname>.
+3. Assign the permissions `(networkmanager.tag.<Tagname>)`.
 4. Put the correct placeholder in your Chat plugin (PAPI: %networkmanager_tag%, MVdW: {networkmanager_tag}).
 
 ## Commands
