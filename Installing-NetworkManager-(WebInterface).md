@@ -16,3 +16,5 @@
 1. Cannot Write File: It means it can't write to the config.php file. You need to give it the correct permissions. Repeat step 3.
 2. Cannot connect to database: Make sure the MySQL details you filled in are correct.
 3. You can't login. Make sure you have installed and configured the NetworkManager plugin on BungeeCord. If you did verify if your account was created with the console command 'networkmanager account check [username]'.
+4. If you cannot change your language then the languages folder does not have write permissions. The Web Interface needs to download the language file from the internet and save it in the languages folder. Repeat step 5.
+5. If you cannot change any web interface settings then the settings.json file does not have write permissions Repeat step 6.
