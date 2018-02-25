@@ -76,5 +76,6 @@
 # NetworkManager Bridge
 
 * `/nmb (reload)`
-* `/reportsgui`
-* `/lookupgui (username)`
+* `/tps`
+* `/reportsgui (page)`
+* `/lookupgui (page/username)`
