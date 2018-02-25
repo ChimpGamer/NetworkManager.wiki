@@ -22,44 +22,44 @@
 * `/unmute <username>`
 
 ## Permissions
-* /nmperms user [username] add/remove [permission]
-* /nmperms user [username] clearperms
-* /nmperms user [username] addgroup [group] (server)
-* /nmperms user [username] removegroup [group] (server)
-* /nmperms user [username] setgroup [group] (server)
-* /nmperms user [username] prefix/suffix set [prefix/suffix]
-* /nmperms user [username] prefix/suffix remove
-* /nmperms user [username] haspermission [permission]
-* /nmperms user [username]
+* `/nmperms user [username] add/remove [permission]`
+* `/nmperms user [username] clearperms`
+* `/nmperms user [username] addgroup [group] (server)`
+* `/nmperms user [username] removegroup [group] (server)`
+* `/nmperms user [username] setgroup [group] (server)`
+* `/nmperms user [username] prefix/suffix set [prefix/suffix]`
+* `/nmperms user [username] prefix/suffix remove`
+* `/nmperms user [username] haspermission [permission]`
+* `/nmperms user [username]`
 
-* /nmperms groups
-* /nmperms group [group] create (weight)
-* /nmperms group [group] delete
-* /nmperms group [group] add/remove [permission] (server)
-* /nmperms group [group] clearperms
-* /nmperms group [group] setdefault [true|false]
-* /nmperms group [group] prefix/suffix set [prefix/suffix]
-* /nmperms group [group] prefix/suffix remove
-* /nmperms group [group] haspermission [permission]
-* /nmperms group [group] members
-* /nmperms group [group]
+* `/nmperms groups`
+* `/nmperms group [group] create (weight)`
+* `/nmperms group [group] delete`
+* `/nmperms group [group] add/remove [permission] (server)`
+* `/nmperms group [group] clearperms`
+* `/nmperms group [group] setdefault [true|false]`
+* `/nmperms group [group] prefix/suffix set [prefix/suffix]`
+* `/nmperms group [group] prefix/suffix remove`
+* `/nmperms group [group] haspermission [permission]`
+* `/nmperms group [group] members`
+* `/nmperms group [group]`
 
-* /nmperms reload (global)
+* `/nmperms reload (global)`
 
 ## Chat
-* /staffchat <message>
-* /staffchat toggle
-* /adminchat <message>
-* /adminchat toggle
-* /chatlock
-* /clearchat <global/servername>
-* /chatlog <username>
-* /msg <username> <message>
-* /msg toggle
-* /reply <message>
-* /helpop <message>
-* /announce <global/servername> <message>
-* /socialspy
+* `/staffchat <message>`
+* `/staffchat toggle`
+* `/adminchat <message>`
+* `/adminchat toggle`
+* `/chatlock`
+* `/clearchat <global/servername>`
+* `/chatlog <username>`
+* `/msg <username> <message>`
+* `/msg toggle`
+* `/reply <message>`
+* `/helpop <message>`
+* `/announce <global/servername> <message>`
+* `/socialspy`
 
 ## Others
 * /ping (username)
