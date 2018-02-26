@@ -45,6 +45,9 @@ Permission for almost everything is: `networkmanager.*`
 `networkmanager.color.white`<br>
 
 ## Others
+`networkmanager.notify.joinbanned`<br>
+`networkmanager.notify.*`<br>
+
 `networkmanager.adminchat`<br>
 `networkmanager.announce`<br>
 `networkmanager.announce.server`<br>
