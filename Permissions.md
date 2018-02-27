@@ -1,7 +1,7 @@
 Here you will find the Permission of NetworkManager and NetworkManagerBridge.
 If there is a permission missing or you can't find one. Please contact us!
 
-Permission for almost everything is: `networkmanager.*`
+Permission for almost everything is: `networkmanager.admin`
 
 ## Punishments
 `networkmanager.punishment.ban`<br>
