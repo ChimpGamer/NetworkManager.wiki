@@ -5,7 +5,7 @@
 
 ## Installation
 
-1. Drop the plugin (NetworkManager) in your Spigot plugins folder.
+1. Drop the plugin (NetworkManagerBridge) in your Spigot plugins folder.
 2. Start your Spigot server.
 3. Open the settings.yml located at /plugins/NetworkManagerBridge/settings.yml.
 4. Enter your MySQL host, port, username, password and database.
