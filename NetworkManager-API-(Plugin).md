@@ -3,7 +3,7 @@
 
 #NetworkManager BungeeCord
 
-```
+```java
 public class ExampleAPI {
     private NetworkManager networkManager;
     private NetworkManagerAPI networkManagerAPI;
@@ -59,7 +59,7 @@ public class ExampleAPI {
 
 #NetworkManagerBridge Spigot
 
-```
+```java
 public class ExampleAPI {
     private NetworkManagerBridge networkManagerBridge;
     private NetworkManagerBridgeAPI networkManagerBridgeAPI;
