@@ -19,3 +19,4 @@
 4. If you cannot change your language then the languages folder does not have write permissions. The Web Interface needs to download the language file from the internet and save it in the languages folder. Repeat step 5.
 5. If you cannot change any web interface settings then the settings.json file does not have write permissions Repeat step 6.
 6. If a page or some pages don't load or don't work as expected you could try to clear your browser cache. If that doesn't solve the issue check if you have an adblocker and try to disable it.
+7. If a page or some pages don't load or are very slow then you might wanna check your php version. If you are using php 5+ then this could be the issue. Update your PHP version to at least 7+
