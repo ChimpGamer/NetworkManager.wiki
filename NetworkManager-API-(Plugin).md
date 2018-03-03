@@ -46,10 +46,14 @@ public class ExampleAPI {
 }
 ```
 
-## Events
+## Events (BungeeCord)
+* AdminChat
+* ChatLogEvent
 * CommandBlockerEven
 * FilterEvent
-* MsgEvent
+* HelpOPEvent
+* NicknameChangeEvent
+* PrivateMessageEvent
 * PunishmentEvent
 * StaffChatEvent
 
@@ -61,7 +65,7 @@ public class ExampleAPI {
     private NetworkManagerBridgeAPI networkManagerBridgeAPI;
 
     public ExampleAPI() {
-        Plugin plugin = Plugin plugin = Bukkit.getPluginManager().getPlugin("NetworkManagerBridge");
+        Plugin plugin = Bukkit.getPluginManager().getPlugin("NetworkManagerBridge");
         if(plugin != null) {
             networkManagerBridge = (NetworkManagerBridge)plugin;
             networkManagerBridgeAPI = networkManagerBridge.getNetworkManagerBridgeAPI();
@@ -69,22 +73,26 @@ public class ExampleAPI {
     }
 
     public Player getPlayer(UUID uuid) {
-        return getNetworkManagerAPI().getPlayer(uuid);
+        return getNetworkManagerBridgeAPI().getPlayer(uuid);
     }
 
     public Player getPlayer(String username) {
         return getNetworkManagerBridgeAPI().getPlayer(username);
     }
-    
+
     public PermissionPlayer getPermissionsPlayer(UUID uuid) {
         return getNetworkManagerBridgeAPI().getPermissionManager().getPermissionPlayer(uuid);
     }
 
     public String getPlayerNickname(String username) {
-        return getNetworkManagerBridgeAPI().getPlayer(username).getNickname();
+        return getPlayer(username).getNickname();
     }
     
-    public ArrayList<Group> getPlayerGroups(UUID uuid) {
+    public String getPlayerTag(UUID uuid) {
+        return getPlayer(uuid).getTag();
+    }
+
+    public List<Group> getPlayerGroups(UUID uuid) {
         return getPermissionsPlayer(uuid).getGroups();
     }
 
