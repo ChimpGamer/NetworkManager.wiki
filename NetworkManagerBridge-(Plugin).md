@@ -12,3 +12,6 @@
 5. (Optional) Enable Redis. Enter redis host and password if you set one.
 6. If you use the permission system maken sure you set the correct servername in the settings.yml.
 7. Restart your Spigot server and it should work without issues.
+
+## Common issues
+1. If you see something like this: "Could not create connection to database server. Attempted reconnect 3 times. Giving up." it means it couldn't connect to your MySQL database. Check in the setting.yml if you have set the correct settings.
