@@ -1,5 +1,7 @@
 **Work in progress**
 
+The `[default]` user is like a template for all new users. So when a new user joins everything applied to [default] will apply on the new user.
+
 ## Commands
 
 `/nmperms user <user>`<br>
