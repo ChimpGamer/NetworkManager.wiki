@@ -23,7 +23,7 @@ public class ExampleAPI {
     public Player getPlayer(String username) {
         return getNetworkManagerAPI().getPlayer(username);
     }
-    
+
     public PermissionPlayer getPermissionsPlayer(UUID uuid) {
         return getNetworkManager().getPermissionManager().getPermissionPlayer(uuid);
     }
@@ -31,8 +31,8 @@ public class ExampleAPI {
     public String getPlayerNickname(String username) {
         return getNetworkManagerAPI().getPlayer(username).getNickname();
     }
-    
-    public ArrayList<Group> getPlayerGroups(UUID uuid) {
+
+    public List<Group> getPlayerGroups(UUID uuid) {
         return getPermissionsPlayer(uuid).getGroups();
     }
 
