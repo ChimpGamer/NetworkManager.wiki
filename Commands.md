@@ -8,7 +8,7 @@
 | `/networkmanager reload` | `networkmanager.admin`  | Reloads the cache and uploads data to the database |
 | `/networkmanager test` | `networkmanager.admin`  | Shows the help page of all test commands |
 | `/nmperms` | `networkmanager.permissions` | Shows all commands regarding the permissions |
-| `/ban <username> <reason>` | `networkmanager.punishment.ban | Shows all commands regarding the permissions |
+| `/ban <username> <reason>` | `networkmanager.punishment.ban` | Shows all commands regarding the permissions |
 | `/tempban <username> <duration> <reason> (duration could be 7d for 7 days. 1mo for 1 month etc)` | `networkmanager.punishment.tempban` | Shows all commands regarding the permissions |
 | `/ipban <username> <reason>` | `networkmanager.punishment.ipban` | Shows all commands regarding the permissions |
 | `/mute <username> <reason>` | `networkmanager.punishment.mute` | Shows all commands regarding the permissions |
