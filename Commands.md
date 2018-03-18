@@ -3,7 +3,7 @@
 *Work in progress*
 
 | Command  | Permission | Description |
-| ------------- | ------------- | ------------- |
+| --- | --- | ------------- |
 | `/networkmanager` | `networkmanager.admin`  | Shows the help page of the main commands |
 | `/networkmanager reload` | `networkmanager.admin`  | Reloads the cache and uploads data to the database |
 | `/networkmanager test` | `networkmanager.admin`  | Shows the help page of all test commands |
