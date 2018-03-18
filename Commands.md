@@ -8,17 +8,17 @@
 | `/networkmanager reload` | `networkmanager.admin`  | Reloads the cache and uploads data to the database |
 | `/networkmanager test` | `networkmanager.admin`  | Shows the help page of all test commands |
 | `/nmperms` | `networkmanager.permissions` | Shows all commands regarding the permissions |
-| `/ban <username> <reason>` | `networkmanager.punishment.ban` | Shows all commands regarding the permissions |
-| `/tempban <username> <duration> <reason> (duration could be 7d for 7 days. 1mo for 1 month etc)` | `networkmanager.punishment.tempban` | Shows all commands regarding the permissions |
-| `/ipban <username> <reason>` | `networkmanager.punishment.ipban` | Shows all commands regarding the permissions |
-| `/mute <username> <reason>` | `networkmanager.punishment.mute` | Shows all commands regarding the permissions |
-| `/tempmute <username> <duration> <reason> (duration could be 7d for 7 days. 1mo for 1 month etc)` | `networkmanager.punishment.tempmute` | Shows all commands regarding the permissions |
-| `/ipmute <username> <reason>` | `networkmanager.punishment.ipmute` | Shows all commands regarding the permissions |
-| `/kick <username> <reason>` | `networkmanager.punishment.kick` | Shows all commands regarding the permissions |
-| `/warn <username> <reason>` | `networkmanager.punishment.warn` | Shows all commands regarding the permissions |
-| `/note <username> <reason>` | `networkmanager.punishment.note` | Shows all commands regarding the permissions |
-| `/unban <username>` | `networkmanager.punishment.unban` | Shows all commands regarding the permissions |
-| `/unmute <username>` | `networkmanager.punishment.unmute` | Shows all commands regarding the permissions |
+| `/ban <username> <reason>` | `networkmanager.punishment.ban` | Ban Command |
+| `/tempban <username> <duration> <reason> (duration could be 7d for 7 days. 1mo for 1 month etc)` | `networkmanager.punishment.tempban` | Temp Ban Command |
+| `/ipban <username> <reason>` | `networkmanager.punishment.ipban` | IP Ban Command |
+| `/mute <username> <reason>` | `networkmanager.punishment.mute` | Mute Command |
+| `/tempmute <username> <duration> <reason> (duration could be 7d for 7 days. 1mo for 1 month etc)` | `networkmanager.punishment.tempmute` | Temp Mute Command |
+| `/ipmute <username> <reason>` | `networkmanager.punishment.ipmute` | IP Mute Command |
+| `/kick <username> <reason>` | `networkmanager.punishment.kick` | Kick Command |
+| `/warn <username> <reason>` | `networkmanager.punishment.warn` | Warn Command |
+| `/note <username> <reason>` | `networkmanager.punishment.note` | Note Command |
+| `/unban <username>` | `networkmanager.punishment.unban` | Unban Command |
+| `/unmute <username>` | `networkmanager.punishment.unmute` | Unmute Command |
 
 ## Permissions
 * `/nmperms user [username] add/remove [permission]`
