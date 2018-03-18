@@ -2,24 +2,23 @@
 
 *Work in progress*
 
-## Console only
-* `/networkmanager (reload)`
-* `/networkmanager account create <username> <password>`
-* `/networkmanager account <delete/check> <username>`  
-* `/networkmanager test (database)`
-
-## Punishments
-* `/ban <username> <reason>`
-* `/tempban <username> <duration> <reason> (duration could be 7d for 7 days. 1mo for 1 month etc)`
-* `/ipban <username> <reason>`
-* `/mute <username> <reason>`
-* `/tempmute <username> <duration> <reason> (duration could be 7d for 7 days. 1mo for 1 month etc)`
-* `/ipmute <username> <reason>`
-* `/kick <username> <reason>`
-* `/warn <username> <reason>`
-* `/note <username> <reason>`
-* `/unban <username>`
-* `/unmute <username>`
+| Command  | Permission | Description |
+| ------------- | ------------- | ------------- |
+| `/networkmanager` | `networkmanager.admin`  | Shows the help page of the main commands |
+| `/networkmanager reload` | `networkmanager.admin`  | Reloads the cache and uploads data to the database |
+| `/networkmanager test` | `networkmanager.admin`  | Shows the help page of all test commands |
+| `/nmperms` | `networkmanager.permissions` | Shows all commands regarding the permissions |
+| `/ban <username> <reason>` | `networkmanager.punishment.ban | Shows all commands regarding the permissions |
+| `/tempban <username> <duration> <reason> (duration could be 7d for 7 days. 1mo for 1 month etc)` | `networkmanager.punishment.tempban` | Shows all commands regarding the permissions |
+| `/ipban <username> <reason>` | `networkmanager.punishment.ipban` | Shows all commands regarding the permissions |
+| `/mute <username> <reason>` | `networkmanager.punishment.mute` | Shows all commands regarding the permissions |
+| `/tempmute <username> <duration> <reason> (duration could be 7d for 7 days. 1mo for 1 month etc)` | `networkmanager.punishment.tempmute` | Shows all commands regarding the permissions |
+| `/ipmute <username> <reason>` | `networkmanager.punishment.ipmute` | Shows all commands regarding the permissions |
+| `/kick <username> <reason>` | `networkmanager.punishment.kick` | Shows all commands regarding the permissions |
+| `/warn <username> <reason>` | `networkmanager.punishment.warn` | Shows all commands regarding the permissions |
+| `/note <username> <reason>` | `networkmanager.punishment.note` | Shows all commands regarding the permissions |
+| `/unban <username>` | `networkmanager.punishment.unban` | Shows all commands regarding the permissions |
+| `/unmute <username>` | `networkmanager.punishment.unmute` | Shows all commands regarding the permissions |
 
 ## Permissions
 * `/nmperms user [username] add/remove [permission]`
