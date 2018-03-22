@@ -50,7 +50,7 @@
 * `/staffchat toggle`
 * `/adminchat <message>`
 * `/adminchat toggle`
-* `/chatlock`
+* `/chatlock <all/servername>`
 * `/clearchat <global/servername>`
 * `/chatlog <username>`
 * `/msg <username> <message>`
