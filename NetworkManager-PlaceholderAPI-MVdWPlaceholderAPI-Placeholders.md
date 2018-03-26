@@ -3,6 +3,7 @@
 ## Requirements
 1. The [NetworkManagerBridge](https://www.spigotmc.org/resources/networkmanagerbridge.44334/) plugin installed and configured on your spigot server.
 2. [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) or [MVdWPlaceholderAPI](https://www.spigotmc.org/resources/mvdwplaceholderapi.11182/) Installed.
+3. (PlaceholderAPI) The NetworkManager Expension. You can download it with "/papi ecloud download NetworkManager".
 
 ## Placeholders
 NOTE: PlaceholderAPI placeholders start and end with % like %networkmanager_players%. MVdWPlaceholderAPI placeholders start and end with {} like {networkmanager_players}.
