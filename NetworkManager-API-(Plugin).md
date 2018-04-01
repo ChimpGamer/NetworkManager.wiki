@@ -1,27 +1,29 @@
 
 ### Basic example of using the NetworkManager api
 
-#NetworkManager BungeeCord
+#NetworkManager (At least v2.1.7) BungeeCord
 
 ```java
 public class ExampleAPI {
-    private NetworkManager networkManager;
-    private NetworkManagerAPI networkManagerAPI;
+    private NetworkManagerPlugin networkManager;
 
     public ExampleAPI() {
         Plugin plugin = ProxyServer.getInstance().getPluginManager().getPlugin("NetworkManager");
         if(plugin != null) {
             networkManager = (NetworkManager)plugin;
-            networkManagerAPI = networkManager.getNetworkManagerAPI();
         }
     }
 
+    public CacheManager getCacheManager() {
+        return getNetworkManager().getCacheManager();
+    }
+
     public Player getPlayer(UUID uuid) {
-        return getNetworkManagerAPI().getPlayer(uuid);
+        return getCacheManager().getCachedPlayer().getPlayer(uuid);
     }
 
     public Player getPlayer(String username) {
-        return getNetworkManagerAPI().getPlayer(username);
+        return getCacheManager().getCachedPlayer().getPlayer(username);
     }
 
     public PermissionPlayer getPermissionsPlayer(UUID uuid) {
@@ -29,19 +31,15 @@ public class ExampleAPI {
     }
 
     public String getPlayerNickname(String username) {
-        return getNetworkManagerAPI().getPlayer(username).getNickname();
+        return getPlayer(username).getNickName();
     }
 
     public List<Group> getPlayerGroups(UUID uuid) {
         return getPermissionsPlayer(uuid).getGroups();
     }
 
-    private NetworkManager getNetworkManager() {
+    private NetworkManagerPlugin getNetworkManager() {
         return networkManager;
-    }
-
-    private NetworkManagerAPI getNetworkManagerAPI() {
-        return networkManagerAPI;
     }
 }
 ```
@@ -57,37 +55,39 @@ public class ExampleAPI {
 * PunishmentEvent
 * StaffChatEvent
 
-#NetworkManagerBridge Spigot
+#NetworkManagerBridge (At least v1.8.6) Spigot
 
 ```java
 public class ExampleAPI {
-    private NetworkManagerBridge networkManagerBridge;
-    private NetworkManagerBridgeAPI networkManagerBridgeAPI;
+    private NetworkManagerPlugin networkManagerBridge;
 
     public ExampleAPI() {
         Plugin plugin = Bukkit.getPluginManager().getPlugin("NetworkManagerBridge");
         if(plugin != null) {
-            networkManagerBridge = (NetworkManagerBridge)plugin;
-            networkManagerBridgeAPI = networkManagerBridge.getNetworkManagerBridgeAPI();
+            networkManagerBridge = (NetworkManagerPlugin) plugin;
         }
     }
 
+    public CacheManager getCacheManager() {
+        return getNetworkManagerBridge().getCacheManager();
+    }
+
     public Player getPlayer(UUID uuid) {
-        return getNetworkManagerBridgeAPI().getPlayer(uuid);
+        return getCacheManager().getCachedPlayer().getPlayer(uuid);
     }
 
     public Player getPlayer(String username) {
-        return getNetworkManagerBridgeAPI().getPlayer(username);
+        return getCacheManager().getCachedPlayer().getPlayer(username);
     }
 
     public PermissionPlayer getPermissionsPlayer(UUID uuid) {
-        return getNetworkManagerBridgeAPI().getPermissionManager().getPermissionPlayer(uuid);
+        return getNetworkManagerBridge().getPermissionManager().getPermissionPlayer(uuid);
     }
 
     public String getPlayerNickname(String username) {
-        return getPlayer(username).getNickname();
+        return getPlayer(username).getNickName();
     }
-    
+
     public String getPlayerTag(UUID uuid) {
         return getPlayer(uuid).getTag();
     }
@@ -96,12 +96,8 @@ public class ExampleAPI {
         return getPermissionsPlayer(uuid).getGroups();
     }
 
-    private NetworkManagerBridge getNetworkManagerBridge() {
+    private NetworkManagerPlugin getNetworkManagerBridge() {
         return networkManagerBridge;
-    }
-
-    private NetworkManagerBridgeAPI getNetworkManagerBridgeAPI() {
-        return networkManagerBridgeAPI;
     }
 }
 ```
