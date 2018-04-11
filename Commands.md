@@ -46,8 +46,16 @@
 | `/nmperms groups` | `networkmanager.permissions.groups` | Groups Command |
 | `/nmperms group [group] create [ladder] [rank]` | `networkmanager.permissions.group.create` | Group create Command |
 | `/nmperms group [group] delete` | `networkmanager.permissions.group.delete` | Group delete Command |
+| `/nmperms group [group] rename [name]` | `networkmanager.permissions.group.rename` | Group rename Command |
+| `/nmperms group [group] setladder [ladder]` | `networkmanager.permissions.group.setladder` | Group setladder Command |
+| `/nmperms group [group] setrank [rank]` | `networkmanager.permissions.group.setrank` | Group setrank Command |
+| `/nmperms group [group] rename [name]` | `networkmanager.permissions.group.rename` | Group rename Command |
 | `/nmperms group [group] add [permission] (server) (world) (expires)` | `networkmanager.permissions.group.add` | Group add permission Command |
 | `/nmperms group [group] remove [permission] (server) (world) (expires)` | `networkmanager.permissions.group.remove` | Group remove permission Command |
+| `/nmperms group [group] parents` | `networkmanager.permissions.group.parents` | Group parent Command |
+| `/nmperms group [group] parents remove [parent]` | `networkmanager.permissions.group.parents` | Group remove parent Command |
+| `/nmperms group [group] parents add [parent]` | `networkmanager.permissions.group.parents` | Group add parent Command |
+| `/nmperms group [group] parents remove [parent]` | `networkmanager.permissions.group.parents` | Group remove parent Command |
 | `/nmperms group [group] clearperms` | `networkmanager.permissions.group.clearperms` | Group clearperms Command |
 | `/nmperms group [group] prefix set [prefix]` | `networkmanager.permissions.group.prefix` | Group prefix Command |
 | `/nmperms group [group] suffix set [suffix]` | `networkmanager.permissions.group.suffix` | Group suffix Command |
