@@ -8,6 +8,12 @@
 | `/networkmanager reload` | `networkmanager.admin`  | Reloads the cache and uploads data to the database |
 | `/networkmanager test` | `networkmanager.admin`  | Shows the help page of all test commands |
 | `/nmperms` | `networkmanager.permissions` | Shows all commands regarding the permissions |
+
+<br>
+
+## Punishments
+| Command  | Permission | Description |
+| --- | --- | ------------- |
 | `/ban <username> <reason>` | `networkmanager.punishment.ban` | Ban Command |
 | `/tempban <username> <duration> <reason> (duration could be 7d for 7 days. 1mo for 1 month etc)` | `networkmanager.punishment.tempban` | Temp Ban Command |
 | `/ipban <username> <reason>` | `networkmanager.punishment.ipban` | IP Ban Command |
@@ -20,16 +26,23 @@
 | `/unban <username>` | `networkmanager.punishment.unban` | Unban Command |
 | `/unmute <username>` | `networkmanager.punishment.unmute` | Unmute Command |
 
+<br>
+
 ## Permissions
-* `/nmperms user [username] add/remove [permission]`
-* `/nmperms user [username] clearperms`
-* `/nmperms user [username] addgroup [group] (server)`
-* `/nmperms user [username] removegroup [group] (server)`
-* `/nmperms user [username] setgroup [group] (server)`
-* `/nmperms user [username] prefix/suffix set [prefix/suffix]`
-* `/nmperms user [username] prefix/suffix remove`
-* `/nmperms user [username] haspermission [permission]`
-* `/nmperms user [username]`
+| Command  | Permission | Description |
+| --- | --- | ------------- |
+| `/nmperms user [username] add [permission]` | `networkmanager.permissions.user.add` | User permission add Command |
+| `/nmperms user [username] remove[permission]` | `networkmanager.permissions.user.remove` | User permission remove Command |
+| `/nmperms user [username] clearperms` | `networkmanager.permissions.user.clearperms` | User clearperms Command |
+| `/nmperms user [username] addgroup [group] (server)` | `networkmanager.permissions.user.addgroup` | User add group Command |
+| `/nmperms user [username] removegroup [group] (server)` | `networkmanager.permissions.user.removegroup` | User remove group Command |
+| `/nmperms user [username] setgroup [group] (server)` | `networkmanager.permissions.user.setgroup` | User set group Command |
+| `/nmperms user [username] prefix set [prefix]` | `networkmanager.permissions.user.setprefix` | User set prefix Command |
+| `/nmperms user [username] suffix set [suffix]` | `networkmanager.permissions.user.setsuffix` | User set suffix Command |
+| `/nmperms user [username] prefix remove` | `networkmanager.permissions.user.removeprefix` | User remove prefixCommand |
+| `/nmperms user [username] suffix remove` | `networkmanager.permissions.user.removesuffix` | User remove suffix Command |
+| `/nmperms user [username] haspermission [permission]` | `networkmanager.permissions.user.haspermission` | User has permission Command |
+| `/nmperms user [username]` | `networkmanager.permissions.user` | User info Command |
 
 * `/nmperms groups`
 * `/nmperms group [group] create (weight)`
