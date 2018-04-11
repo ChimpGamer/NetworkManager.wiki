@@ -37,13 +37,14 @@
 | `/nmperms user [username] addgroup [group] (server) (expires)` | `networkmanager.permissions.user.addgroup` | User add group Command |
 | `/nmperms user [username] removegroup [group] (server)` | `networkmanager.permissions.user.removegroup` | User remove group Command |
 | `/nmperms user [username] setrank [group]` | `networkmanager.permissions.user.setrank` | User set rank Command |
+| `/nmperms user [username] promote [ladder]` | `networkmanager.permissions.user.promote` | User promote Command |
+| `/nmperms user [username] demote [ladder]` | `networkmanager.permissions.user.demote` | User demote Command |
 | `/nmperms user [username] prefix set [prefix]` | `networkmanager.permissions.user.prefix` | User set prefix Command |
 | `/nmperms user [username] suffix set [suffix]` | `networkmanager.permissions.user.suffix` | User set suffix Command |
 | `/nmperms user [username] prefix remove` | `networkmanager.permissions.user.prefix` | User remove prefixCommand |
 | `/nmperms user [username] suffix remove` | `networkmanager.permissions.user.suffix` | User remove suffix Command |
 | `/nmperms user [username] haspermission [permission]` | `networkmanager.permissions.user.haspermission` | User has permission Command |
 | `/nmperms user [username]` | `networkmanager.permissions.user` | User info Command |
-| `/nmperms groups` | `networkmanager.permissions.groups` | Groups Command |
 | `/nmperms group [group] create [ladder] [rank]` | `networkmanager.permissions.group.create` | Group create Command |
 | `/nmperms group [group] delete` | `networkmanager.permissions.group.delete` | Group delete Command |
 | `/nmperms group [group] rename [name]` | `networkmanager.permissions.group.rename` | Group rename Command |
@@ -64,7 +65,9 @@
 | `/nmperms group [group] haspermission [permission]` | `networkmanager.permissions.group.haspermission` | Group haspermission Command |
 | `/nmperms group [group] members` | `networkmanager.permissions.group.members` | Group members Command |
 | `/nmperms group [group]` | `networkmanager.permissions.group` | Group info Command |
-| `/nmperms reload (global)` | `networkmanager.permissions.reload` | Group reload Command |
+| `/nmperms groups` | `networkmanager.permissions.groups` | Groups Command |
+| `/nmperms ladders` | `networkmanager.permissions.ladders` | ladders Command |
+| `/nmperms reload (global)` | `networkmanager.permissions.reload` | reload Command |
 
 ## Chat
 * `/staffchat <message>`
