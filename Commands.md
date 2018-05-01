@@ -14,13 +14,13 @@
 ## Punishments
 | Command  | Permission | Description |
 | --- | --- | ------------- |
-| `/gban <username> <reason>` | `networkmanager.punishment.ban` | Ban Command |
-| `/gtempban <username> <duration> <reason> (duration could be 7d for 7 days. 1mo for 1 month etc)` | `networkmanager.punishment.tempban` | Temp Ban Command |
-| `/gipban <username> <reason>` | `networkmanager.punishment.ipban` | IP Ban Command |
-| `/gmute <username> <reason>` | `networkmanager.punishment.mute` | Mute Command |
-| `/gtempmute <username> <duration> <reason> (duration could be 7d for 7 days. 1mo for 1 month etc)` | `networkmanager.punishment.tempmute` | Temp Mute Command |
-| `/gipmute <username> <reason>` | `networkmanager.punishment.ipmute` | IP Mute Command |
-| `/gkick <username> <reason>` | `networkmanager.punishment.kick` | Kick Command |
+| `/gban <username> <reason>` | `networkmanager.punishment.gban` | Global Ban Command |
+| `/gtempban <username> <duration> <reason> (duration could be 7d for 7 days. 1mo for 1 month etc)` | `networkmanager.punishment.gtempban` | Global Temp Ban Command |
+| `/gipban <username> <reason>` | `networkmanager.punishment.gipban` | Global IP Ban Command |
+| `/gmute <username> <reason>` | `networkmanager.punishment.gmute` | Global Mute Command |
+| `/gtempmute <username> <duration> <reason> (duration could be 7d for 7 days. 1mo for 1 month etc)` | `networkmanager.punishment.gtempmute` | Global Temp Mute Command |
+| `/gipmute <username> <reason>` | `networkmanager.punishment.gipmute` | Global IP Mute Command |
+| `/gkick <username> <reason>` | `networkmanager.punishment.gkick` | Global Kick Command |
 | `/ban <username> <server> <reason>` | `networkmanager.punishment.ban` | Ban Command |
 | `/tempban <username> <server> <duration> <reason> (duration could be 7d for 7 days. 1mo for 1 month etc)` | `networkmanager.punishment.tempban` | Temp Ban Command |
 | `/ipban <username> <server> <reason>` | `networkmanager.punishment.ipban` | IP Ban Command |
@@ -30,8 +30,8 @@
 | `/kick <username> <server> <reason>` | `networkmanager.punishment.kick` | Kick Command |
 | `/warn <username> <reason>` | `networkmanager.punishment.warn` | Warn Command |
 | `/note <username> <reason>` | `networkmanager.punishment.note` | Note Command |
-| `/gunban <username>` | `networkmanager.punishment.unban` | Unban Command |
-| `/gunmute <username>` | `networkmanager.punishment.unmute` | Unmute Command |
+| `/gunban <username>` | `networkmanager.punishment.gunban` | Global Unban Command |
+| `/gunmute <username>` | `networkmanager.punishment.gunmute` | Global Unmute Command |
 | `/unban <username>` | `networkmanager.punishment.unban` | Unban Command |
 | `/unmute <username>` | `networkmanager.punishment.unmute` | Unmute Command |
 
