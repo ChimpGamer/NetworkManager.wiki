@@ -32,8 +32,8 @@
 | `/note <username> <reason>` | `networkmanager.punishment.note` | Note Command |
 | `/gunban <username>` | `networkmanager.punishment.gunban` | Global Unban Command |
 | `/gunmute <username>` | `networkmanager.punishment.gunmute` | Global Unmute Command |
-| `/unban <username>` | `networkmanager.punishment.unban` | Unban Command |
-| `/unmute <username>` | `networkmanager.punishment.unmute` | Unmute Command |
+| `/unban <username> <server>` | `networkmanager.punishment.unban` | Unban Command |
+| `/unmute <username> <server>` | `networkmanager.punishment.unmute` | Unmute Command |
 
 <br>
 
@@ -111,3 +111,106 @@
 * `/tps`
 * `/reportsgui (page)`
 * `/lookupgui (page/username)`
+
+# Some Permissions
+
+
+Colors:
+* networkmanager.color.black
+* networkmanager.color.dark_blue
+* networkmanager.color.dark_green
+* networkmanager.color.dark_aqua
+* networkmanager.color.dark_red
+* networkmanager.color.dark_purple
+* networkmanager.color.gold
+* networkmanager.color.gray
+* networkmanager.color.dark_gray
+* networkmanager.color.blue
+* networkmanager.color.green
+* networkmanager.color.aqua
+* networkmanager.color.red
+* networkmanager.color.light_purple
+* networkmanager.color.white
+* networkmanager.color.rainbow
+-------------------
+Punishments:
+* networkmanager.punishment.gban.alert
+* networkmanager.punishment.gtempban.alert
+* networkmanager.punishment.gipban.alert
+* networkmanager.punishment.gmute.alert
+* networkmanager.punishment.gtempmute.alert
+* networkmanager.punishment.gipmute.alert
+* networkmanager.punishment.gkick.alert
+* networkmanager.punishment.ban.alert
+* networkmanager.punishment.tempban.alert
+* networkmanager.punishment.ipban.alert
+* networkmanager.punishment.mute.alert
+* networkmanager.punishment.tempmute.alert
+* networkmanager.punishment.ipmute.alert
+* networkmanager.punishment.kick.alert
+* networkmanager.punishment.warn.alert
+* networkmanager.punishment.report.alert
+* networkmanager.punishment.note.alert
+-------------------
+Others:
+* networkmanager.notify.joinbanned
+* networkmanager.notify.*
+
+* networkmanager.adminchat
+* networkmanager.announce
+* networkmanager.announce.server
+* networkmanager.announce.global
+* networkmanager.announce.*
+* networkmanager.chatlock
+* networkmanager.chatlog
+* networkmanager.clearchat.bypass
+* networkmanager.clearchat.*
+* networkmanager.find
+* networkmanager.gtps
+* networkmanager.helpop
+* networkmanager.helpop.notify
+* networkmanager.lookup
+* networkmanager.lookup.ip
+* networkmanager.maintenance
+* networkmanager.maintenance.toggle
+* networkmanager.maintenance.enable
+* networkmanager.maintenance.disable
+* networkmanager.maintenance.status
+* networkmanager.maintenance.*
+* networkmanager.msg
+* networkmanager.nickname
+* networkmanager.permissions
+* networkmanager.ping
+* networkmanager.ping.other
+* networkmanager.ping.*
+* networkmanager.playtime
+* networkmanager.playtime.other
+* networkmanager.playtime.top
+* networkmanager.playtime.*
+* networkmanager.reports
+* networkmanager.seen
+* networkmanager.socialspy
+* networkmanager.staffchat
+* networkmanager.staff
+* networkmanager.slashserver.<servername>
+* networkmanager.slashserver.*
+* networkmanager.tickets
+* networkmanager.chatlock.bypass
+* networkmanager.anticaps.bypass
+* networkmanager.commandblocker.bypass
+* networkmanager.maintenance.bypass
+* networkmanager.notification.join
+* networkmanager.fullproxy.bypass
+* networkmanager.tabcompletechat
+* networkmanager.reports.gui
+* networkmanager.lookup.gui
+* networkmanager.punishment.gui
+* networkmanager.tags.gui
+* networkmanager.tag.create
+* networkmanager.tag.delete
+* networkmanager.tag.setdescription
+* networkmanager.tag.set
+* networkmanager.tag.unset
+* networkmanager.tag.<tag>
+* networkmanager.tag.*
+-------------------
