@@ -79,10 +79,12 @@
 | `/nmperms reload (global)` | `networkmanager.permissions.reload` | reload Command |
 
 ## Chat
-* `/staffchat <message>`
-* `/staffchat toggle`
-* `/adminchat <message>`
-* `/adminchat toggle`
+| Command  | Permission | Description |
+| --- | --- | ------------- |
+| `/staffchat <message>` | `networkmanager.staffchat` | Staffchat command |
+| `/staffchat toggle` | `networkmanager.staffchat` | Staffchat toggle command |
+| `/adminchat <message>` | `networkmanager.adminchat` | Adminchat command |
+| `/adminchat toggle` | `networkmanager.adminchat` | Adminchat toggle command |
 * `/chatlock <all/servername>`
 * `/clearchat <global/servername>`
 * `/chatlog <username>`
