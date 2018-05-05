@@ -112,6 +112,7 @@
 * `/nmb (reload)`
 * `/tps`
 * `/reportsgui (page)`
+* `/punishmentsgui (page)`
 * `/lookupgui (page/username)`
 
 # Some Permissions
