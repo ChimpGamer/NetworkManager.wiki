@@ -1,4 +1,6 @@
 
+https://github.com/ChimpGamer/NetworkManager/tree/master/Pluggie/API-s
+
 ### Basic example of using the NetworkManager api
 
 #NetworkManager (At least v2.1.7) BungeeCord
