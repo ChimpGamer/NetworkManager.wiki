@@ -229,4 +229,6 @@ Others:
 * networkmanager.tag.unset
 * networkmanager.tag.<tag>
 * networkmanager.tag.*
+* networkmanager.party.*
+* networkmanager.party.nolimit
 -------------------
