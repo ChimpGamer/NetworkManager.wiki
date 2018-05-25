@@ -78,6 +78,19 @@
 | `/nmperms ladders` | `networkmanager.permissions.ladders` | ladders Command |
 | `/nmperms reload (global)` | `networkmanager.permissions.reload` | reload Command |
 
+## Party
+| Command  | Permission | Description |
+| --- | --- | ------------- |
+| `/party chat (toggle/message)` | `networkmanager.party.chat` | Party chat command |
+| `/party invite <user>` | `networkmanager.party.invite` | Party invitecommand |
+| `/party join <user>` | `networkmanager.party.join` | Party join command |
+| `/party jump` | `networkmanager.party.jump` | Party jump command |
+| `/party kick <user>` | `networkmanager.party.kick` | Party kick command |
+| `/party leave` | `networkmanager.party.leave` | Party leave command |
+| `/party setowner <user>` | `networkmanager.party.setowner` | Party setowner command |
+| `/party setpublic <true/false>` | `networkmanager.party.setpublic` | Party setpublic command |
+| `/party status` | `networkmanager.party.status` | Party statuscommand |
+
 ## Chat
 | Command  | Permission | Description |
 | --- | --- | ------------- |
