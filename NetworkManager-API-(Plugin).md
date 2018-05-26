@@ -49,12 +49,17 @@ public class ExampleAPI {
 ## Events (BungeeCord)
 * AdminChat
 * ChatLogEvent
-* CommandBlockerEven
+* CommandBlockerEvent
 * FilterEvent
+* GroupPermissionExpiredEvent
 * HelpOPEvent
+* LanguageChangeEvent
 * NicknameChangeEvent
+* PlayerGroupExpiredEvent
+* PlayerPermissionExpiredEvent
 * PrivateMessageEvent
 * PunishmentEvent
+* ReportCloseEvent
 * StaffChatEvent
 
 #NetworkManagerBridge (At least v1.8.6) Spigot
