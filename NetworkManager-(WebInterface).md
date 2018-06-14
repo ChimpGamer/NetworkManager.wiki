@@ -16,7 +16,7 @@
 1. Cannot Write File: It means it can't write to the config.php file. You need to give it the correct permissions. Repeat step 3.
 2. Cannot connect to database: Make sure the MySQL details you filled in are correct.
 3. You can't login. Make sure you have installed and configured the NetworkManager plugin on BungeeCord.
-4. If you cannot change your language then the languages folder does not have write permissions. The Web Interface needs to download the language file from the internet and save it in the languages folder. Repeat step 5.
+4. If you cannot change your language then the languages folder does not have write permissions or you didn't install the php curl extension. The Web Interface needs to download the language file from the internet and save it in the languages folder. Repeat step 5 to give the language folder the correct permission.
 5. If you cannot change any web interface settings then the settings.json file does not have write permissions Repeat step
 6. If a page or some pages don't load or don't work as expected you could try to clear your browser cache. If that doesn't solve the issue check if you have an adblocker and try to disable it.
 7. If a page or some pages don't load or are very slow then you might wanna check your php version. If you are using php 5+ then this could be the issue. Update your PHP version to at least 7+
