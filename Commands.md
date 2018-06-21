@@ -98,8 +98,8 @@
 | `/staffchat toggle` | `networkmanager.staffchat` | Staffchat toggle command |
 | `/adminchat <message>` | `networkmanager.adminchat` | Adminchat command |
 | `/adminchat toggle` | `networkmanager.adminchat` | Adminchat toggle command |
-* `/chatlock <all/servername>`
-* `/clearchat <global/servername>`
+| `/chatlock  <all/servername>` | `networkmanager.chatlock` | Chatlock command |
+| `/clearchat <global/servername>` | `networkmanager.clearchat` | Clearchat command |
 * `/chatlog <username>`
 * `/msg <username> <message>`
 * `/msg toggle`
