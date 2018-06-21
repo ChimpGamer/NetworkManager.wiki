@@ -119,6 +119,8 @@
 * `/seen <username>`
 * `/staff list`
 * `/ticket <list/register/create/respond> (password/title/ticket-id) (message)`
+* `/ticket <list/register/create/respond> (password/title/ticket-id) (message)`
+* `/nm language <language>`
 
 # NetworkManager Bridge
 
