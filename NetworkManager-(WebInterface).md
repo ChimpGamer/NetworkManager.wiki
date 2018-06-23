@@ -4,6 +4,8 @@
 3. Connected the plugin (NetworkManager BungeeCord) to MySQL. *This is required so that the database is populated.*
 
 ## Installation
+TIP: You can use one of the install scripts here to install the WebServer and the NetworkManager files. Then you can just skip to step 2 and skip all the permission steps. If you use one of these scripts make sure you execute them as sudo. Like sudo sh script.sh. You can find the scripts [here](https://github.com/ChimpGamer/NetworkManager/tree/master/Webbie/InstallScripts)
+
 1. You'll need to download the latest version of NetworkManager (WebInterface). Once downloaded unzip the file and upload the content of the ZIP into your web directory. (example: /var/www/html/networkmanager).
 2. Now configure the WebInterface. Navigate to something like: 'http://YOUR_IP_OR_DOMAIN/your_path/install.php'.
 3. Follow the instructions on the screen. You need your MySQL details (Same as the plugin) and ensure you have set 'inc/php/dep/config.php' to permissions 777 before clicking Install Now! (Its recommended to set this back to 644 once you are done).
