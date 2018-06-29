@@ -1,5 +1,7 @@
 # NetworkManager
 
+NOTE: Some commands require a specific module to be Enabled!
+
 *Work in progress*
 
 | Command  | Permission | Description |
@@ -100,35 +102,47 @@
 | `/adminchat toggle` | `networkmanager.adminchat` | Adminchat toggle command |
 | `/chatlock  <all/servername>` | `networkmanager.chatlock` | Chatlock command |
 | `/clearchat <global/servername>` | `networkmanager.clearchat` | Clearchat command |
-* `/chatlog <username>`
-* `/msg <username> <message>`
-* `/msg toggle`
-* `/reply <message>`
-* `/helpop <message>`
-* `/announce <global/servername> <message>`
-* `/socialspy`
+| `/chatlog <username>` | `networkmanager.chatlog` | Chalog command |
+| `/msg <username> <message>` | `networkmanager.msg` | Msg command |
+| `/msg toggle` | `networkmanager.msg` | Msg toggle command |
+| `/reply <message>` | `` | Reply command |
+| `/helpop <message>` | `networkmanager.helpop` | Helpop command |
+| `/announce <global/servername> <message>` | `networkmanager.announce` | Announce command |
+| `/socialspy` | `networkmanager.socialspy` | Socialspy command |
 
 ## Others
-* `/ping (username)`
-* `/playtime (username/top)`
-* `/find <username>`
-* `/gtps`
-* `/lookup <username>`
-* `/maintenance <toggle/enable/disable/status>`
-* `/nick (off/reset/playername) (nickname/off/reset)`
-* `/seen <username>`
-* `/staff list`
-* `/ticket <list/register/create/respond> (password/title/ticket-id) (message)`
-* `/ticket <list/register/create/respond> (password/title/ticket-id) (message)`
-* `/nm language <language>`
+| Command  | Permission | Description |
+| --- | --- | ------------- |
+| `/ping (username)` | `networkmanager.ping/networkmanager.ping.other` | Ping command |
+| `/playtime (username/top)` | `networkmanager.playtime/networkmanager.playtime.other/networkmanager.playtime.top` | Playtime command |
+| `/find <username>` | `networkmanager.find` | Find command |
+| `/gtps` | `networkmanager.gtps` | Gtps command |
+| `/lookup <username>` | `networkmanager.lookup` | Lookup command |
+| `/maintenacne <toggle/enable/disable/status>` | `networkmanager.maintenancemode/networkmanager.maintenancemode.toggle/networkmanager.maintenancemode.enable/networkmanager.maintenancemode.disable/networkmanager.maintenancemode.status/networkmanager.maintenancemode.*` | Maintenancemode command |
+| `/nick (off/reset/username/nickname)` | `networkmanager.nickname/networkmanager.nickname.other` | Nickname command |
+| `/seen <username>` | `networkmanager.seen` | Seen command |
+| `/staff list` | `networkmanager.staff` | Staff command |
+| `/ticket <list/register/create/respond> (password/title/ticket-id) (message)` | `networkmanager.tickets` | Ticket command |
+| `/language <language>` | `networkmanager.language` | Language command |
 
 # NetworkManager Bridge
-
-* `/nmb (reload)`
-* `/tps`
-* `/reportsgui (page)`
-* `/punishmentsgui (page)`
-* `/lookupgui (page/username)`
+| Command  | Permission | Description |
+| --- | --- | ------------- |
+| `/nmb (reload)` | `networkmanager.admin` | NetworkManagerBridge command |
+| `/tps` | `networkmanager.tps` | TPS command |
+| `/reportsgui (page)` | `networkmanager.reportsgui` | ReportsGUI command |
+| `/punishmentsgui (page)` | `networkmanager.punishmentsgui` | PunishmentsGUI command |
+| `/lookupgui (page/username)` | `networkmanager.lookupgui` | LookupGUI command |
+| `/playtimegui (page)` | `networkmanager.playtimegui` | PlaytimeGUI command |
+| `/ticketsgui (page)` | `networkmanager.ticketsgui` | TicketsGUI command |
+| `/lobbyselector` | `networkmanager.lobbyselector` | LobbySelector command that opens a Dynamic LobbySelector and only works with the ServerManager module |
+| `/tags (page)` | `networkmanager.tags.gui` | Opens a GUI with tags |
+| `/tags create <name> <tag> <server/all>` | `networkmanager.tags.create` | Tag create command |
+| `/tags delete <name>` | `networkmanager.tags.delete` | Tag delete command |
+| `/tags setdesc <name> <description>` | `networkmanager.tags.setdescription` | Tag setdescription command |
+| `/tags set <username> <tagname>` | `networkmanager.tags.set` | Tag set command |
+| `/tags unset/clear <username>` | `networkmanager.tags.unset` | Tag unset/clear command |
+| `/tags unset/clear <username>` | `networkmanager.tags.unset` | Tag unset/clear command |
 
 # Some Permissions
 
