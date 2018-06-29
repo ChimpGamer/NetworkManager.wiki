@@ -142,7 +142,6 @@ NOTE: Some commands require a specific module to be Enabled!
 | `/tags setdesc <name> <description>` | `networkmanager.tags.setdescription` | Tag setdescription command |
 | `/tags set <username> <tagname>` | `networkmanager.tags.set` | Tag set command |
 | `/tags unset/clear <username>` | `networkmanager.tags.unset` | Tag unset/clear command |
-| `/tags unset/clear <username>` | `networkmanager.tags.unset` | Tag unset/clear command |
 
 # Some Permissions
 
