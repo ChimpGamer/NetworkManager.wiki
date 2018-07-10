@@ -228,6 +228,7 @@ Others:
 * networkmanager.tickets
 * networkmanager.chatlock.bypass
 * networkmanager.anticaps.bypass
+* networkmanager.antispam.bypass
 * networkmanager.commandblocker.bypass
 * networkmanager.maintenance.bypass
 * networkmanager.notification.join
