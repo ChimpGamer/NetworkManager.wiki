@@ -19,9 +19,11 @@ NOTE: Some commands require a specific module to be Enabled!
 | `/gban <username> <reason>` | `networkmanager.punishment.gban` | Global Ban Command |
 | `/gtempban <username> <duration> <reason> (duration could be 7d for 7 days. 1mo for 1 month etc)` | `networkmanager.punishment.gtempban` | Global Temp Ban Command |
 | `/gipban <username> <reason>` | `networkmanager.punishment.gipban` | Global IP Ban Command |
+| `/gtempipban <username> <duration> <reason> (duration could be 7d for 7 days. 1mo for 1 month etc)` | `networkmanager.punishment.gtempipban` | Global IP Temp Ban Command |
 | `/gmute <username> <reason>` | `networkmanager.punishment.gmute` | Global Mute Command |
 | `/gtempmute <username> <duration> <reason> (duration could be 7d for 7 days. 1mo for 1 month etc)` | `networkmanager.punishment.gtempmute` | Global Temp Mute Command |
 | `/gipmute <username> <reason>` | `networkmanager.punishment.gipmute` | Global IP Mute Command |
+| `/gtempipmute <username> <duration> <reason> (duration could be 7d for 7 days. 1mo for 1 month etc)` | `networkmanager.punishment.gtempipmute` | Global Temp IP Mute Command |
 | `/gkick <username> <reason>` | `networkmanager.punishment.gkick` | Global Kick Command |
 | `/ban <username> <server> <reason>` | `networkmanager.punishment.ban` | Ban Command |
 | `/tempban <username> <server> <duration> <reason> (duration could be 7d for 7 days. 1mo for 1 month etc)` | `networkmanager.punishment.tempban` | Temp Ban Command |
@@ -124,6 +126,7 @@ NOTE: Some commands require a specific module to be Enabled!
 | `/staff list` | `networkmanager.staff` | Staff command |
 | `/ticket <list/register/create/respond> (password/title/ticket-id) (message)` | `networkmanager.tickets` | Ticket command |
 | `/language <language>` | `networkmanager.language` | Language command |
+| `/execute <allproxies/server/proxyid> <command>` | `networkmanager.execute` | Execute command |
 
 # NetworkManager Bridge
 | Command  | Permission | Description |
