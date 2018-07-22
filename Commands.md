@@ -246,8 +246,8 @@ Others:
 * networkmanager.tag.setdescription
 * networkmanager.tag.set
 * networkmanager.tag.unset
-* networkmanager.tag.<tag>
-* networkmanager.tag.*
+* networkmanager.tags.<tag>
+* networkmanager.tags.*
 * networkmanager.party.*
 * networkmanager.party.nolimit
 -------------------
