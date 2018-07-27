@@ -127,6 +127,7 @@ NOTE: Some commands require a specific module to be Enabled!
 | `/ticket <list/register/create/respond> (password/title/ticket-id) (message)` | `networkmanager.tickets` | Ticket command |
 | `/language <language>` | `networkmanager.language` | Language command |
 | `/execute <allproxies/server/proxyid> <command>` | `networkmanager.execute` | Execute command |
+| `/notify` | `networkmanager.notify` | notify command (Toggles in-game notifications) |
 
 # NetworkManager Bridge
 | Command  | Permission | Description |
@@ -203,6 +204,7 @@ Others:
 * networkmanager.gtps
 * networkmanager.helpop
 * networkmanager.helpop.notify
+* networkmanager.notify.ticket.new
 * networkmanager.lookup
 * networkmanager.lookup.ip
 * networkmanager.maintenance
