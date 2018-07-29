@@ -33,6 +33,7 @@ NOTE: Some commands require a specific module to be Enabled!
 | `/ipmute <username> <server> <reason>` | `networkmanager.punishment.ipmute` | IP Mute Command |
 | `/kick <username> <server> <reason>` | `networkmanager.punishment.kick` | Kick Command |
 | `/warn <username> <reason>` | `networkmanager.punishment.warn` | Warn Command |
+| `/report <username> <reason>` | `networkmanager.punishment.report` | Report Command |
 | `/note <username> <reason>` | `networkmanager.punishment.note` | Note Command |
 | `/gunban <username>` | `networkmanager.punishment.gunban` | Global Unban Command |
 | `/gunmute <username>` | `networkmanager.punishment.gunmute` | Global Unmute Command |
