@@ -244,11 +244,11 @@ Others:
 * networkmanager.lookup.gui
 * networkmanager.punishment.gui
 * networkmanager.tags.gui
-* networkmanager.tag.create
-* networkmanager.tag.delete
-* networkmanager.tag.setdescription
-* networkmanager.tag.set
-* networkmanager.tag.unset
+* networkmanager.tags.create
+* networkmanager.tags.delete
+* networkmanager.tags.setdescription
+* networkmanager.tags.set
+* networkmanager.tags.unset
 * networkmanager.tags.<tag>
 * networkmanager.tags.*
 * networkmanager.party.*
