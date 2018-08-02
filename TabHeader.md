@@ -4,6 +4,8 @@
 3. Enter the refresh time of the tabheader in setting_tabheader_refresh. (Default 5.)
 
 ## Variables
+Some variables. (May be outdated)
+
 `%newline%`<br>
 `%pluginprefix%`<br>
 `%playername%`<br>
