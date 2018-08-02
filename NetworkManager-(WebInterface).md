@@ -10,7 +10,7 @@ TIP: You can use one of the install scripts here to install the WebServer and th
 2. Ensure you have set 'inc/php/dep/config.php', 'inc/json/settings.json' and 'inc/php/dep/language' (folder) to permissions 777.
 3. Now configure the WebInterface. Navigate to something like: 'http://YOUR_IP_OR_DOMAIN/your_path/install.php'.
 4. Follow the instructions on the screen. You need your MySQL details (Same as the plugin) and ensure you have set 'inc/php/dep/config.php' to permissions 777 before clicking Install Now! (Its recommended to set this back to 644 once you are done).
-5. Now you create the Admin account. (Its preferred to give accounts the same name as they have in-game). Then you will be redirected to the login.
+5. Now you create the Admin account. (Its preferred to give accounts the same name as they have in-game. Several functions depend on it.). Then you will be redirected to the login.
 6. Delete the install.php and install_data.php. Thats all!
 
 ## Common issues
