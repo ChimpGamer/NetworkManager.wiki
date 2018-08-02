@@ -2,8 +2,9 @@
 
 ## Requirements
 1. The NetworkManagerBridge plugin installed and configured on your spigot server.
-2. PlaceholderAPI or MVdWPlaceholderAPI Installed.
-3. A chat plugin that supports PlaceholderAPI or MVdWPlaceholderAPI.
+2. A Permission system.
+3. PlaceholderAPI or MVdWPlaceholderAPI Installed (Depends on where you are gonna use it).
+4. A chat plugin that supports PlaceholderAPI or MVdWPlaceholderAPI (You can also just use the tags in a scoreboard plugin or so).
 
 ## Installation
 1. Enable the tags module (module_tags).
