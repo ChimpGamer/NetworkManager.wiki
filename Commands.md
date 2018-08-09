@@ -121,7 +121,7 @@ NOTE: Some commands require a specific module to be Enabled!
 | `/find <username>` | `networkmanager.find` | Find command |
 | `/gtps` | `networkmanager.gtps` | Gtps command |
 | `/lookup <username>` | `networkmanager.lookup` | Lookup command |
-| `/maintenacne <toggle/enable/disable/status>` | `networkmanager.maintenancemode/networkmanager.maintenancemode.toggle/networkmanager.maintenancemode.enable/networkmanager.maintenancemode.disable/networkmanager.maintenancemode.status/networkmanager.maintenancemode.*` | Maintenancemode command |
+| `/maintenance <toggle/enable/disable/status>` | `networkmanager.maintenance/networkmanager.maintenance.toggle/networkmanager.maintenance.enable/networkmanager.maintenance.disable/networkmanager.maintenance.status/networkmanager.maintenance.*` | Maintenancemode command |
 | `/nick (off/reset/username/nickname)` | `networkmanager.nickname/networkmanager.nickname.other` | Nickname command |
 | `/seen <username>` | `networkmanager.seen` | Seen command |
 | `/staff list` | `networkmanager.staff` | Staff command |
