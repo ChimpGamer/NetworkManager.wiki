@@ -136,7 +136,7 @@ NOTE: Some commands require a specific module to be Enabled!
 | `/nmb (reload)` | `networkmanager.admin` | NetworkManagerBridge command |
 | `/tps` | `networkmanager.tps` | TPS command |
 | `/reportsgui (page)` | `networkmanager.reportsgui` | ReportsGUI command |
-| `/punishmentsgui (page)` | `networkmanager.punishmentsgui` | PunishmentsGUI command |
+| `/punishmentsgui (page)` | `networkmanager.punishments.gui` | PunishmentsGUI command |
 | `/lookupgui (page/username)` | `networkmanager.lookupgui` | LookupGUI command |
 | `/playtimegui (page)` | `networkmanager.playtimegui` | PlaytimeGUI command |
 | `/ticketsgui (page)` | `networkmanager.ticketsgui` | TicketsGUI command |
