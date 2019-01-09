@@ -12,6 +12,7 @@ NOTE: PlaceholderAPI placeholders start and end with % like %networkmanager_play
 networkmanager_players<br>
 networkmanager_nickname<br>
 networkmanager_country<br>
+networkmanager_language<br>
 networkmanager_playtime<br>
 networkmanager_version<br>
 networkmanager_firstlogin<br>
