@@ -229,7 +229,7 @@ Others:
 * networkmanager.socialspy
 * networkmanager.staffchat
 * networkmanager.staff
-* networkmanager.slashserver.<servername>
+* `networkmanager.slashserver.<servername>`
 * networkmanager.slashserver.*
 * networkmanager.tickets
 * networkmanager.chatlock.bypass
